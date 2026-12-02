@@ -1,0 +1,16 @@
+services:
+  multisig-drill:
+    build: .
+    image: multisig-treasury-drill:latest
+    container_name: multisig-treasury-drill
+    ports:
+      - "8000:8000"
+    volumes:
+      - multisig-data:/data
+    environment:
+      MULTISIG_DB: /data/multisig.db
+      SEED_SAMPLE: "1"
+    restart: unless-stopped
+
+volumes:
+  multisig-data:

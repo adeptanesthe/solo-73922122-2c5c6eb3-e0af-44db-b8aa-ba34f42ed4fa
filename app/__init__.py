@@ -1,0 +1,5 @@
+"""Offline multisig treasury drill package."""
+
+from .web import create_app
+
+__all__ = ["create_app"]
